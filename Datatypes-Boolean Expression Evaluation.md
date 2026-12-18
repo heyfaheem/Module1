@@ -36,3 +36,4 @@ c: 1
 d: 5
 ~~~
 ## Result
+Thus, the Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was written, executed, and verified successfully.
