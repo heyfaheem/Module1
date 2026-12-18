@@ -28,3 +28,4 @@ EVEN
 ~~~
 
 ## Result
+Thus, the Python program to check whether the given number is even or odd using if...else statements was written, executed, and verified successfully.
